@@ -1,0 +1,13 @@
+1. The total revenue generated is 308799.
+
+2. Electronics category contributes the highest revenue, while Accessories contribute less.
+
+3. The city with the highest sales is Hyderabad.
+
+4. The most preferred payment mode is UPI.
+
+5. The product that generates the highest revenue is Laptop.
+
+6. The average order value is 34311.
+
+7. The highest single order revenue is 99999 (Order ID: 107).
